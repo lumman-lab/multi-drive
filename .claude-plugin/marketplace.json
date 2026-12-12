@@ -1,0 +1,17 @@
+{
+  "name": "multi-drive",
+  "owner": {
+    "name": "Lumman",
+    "url": "https://lumman.co"
+  },
+  "metadata": {
+    "description": "The Multi Drive plugin for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "multi-drive",
+      "source": "./",
+      "description": "OneDrive and Dropbox MCP for AI apps: find, read and organise files across all your drives."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "multi-drive": {
+      "type": "http",
+      "url": "https://drive.lumman.co/mcp"
+    }
+  }
+}

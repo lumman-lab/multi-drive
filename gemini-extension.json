@@ -1,0 +1,14 @@
+{
+  "name": "multi-drive",
+  "version": "1.0.0",
+  "description": "OneDrive and Dropbox MCP for AI apps: find, read and organise files across all your drives.",
+  "mcpServers": {
+    "multi-drive": {
+      "type": "http",
+      "url": "https://drive.lumman.co/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}

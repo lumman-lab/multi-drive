@@ -1,0 +1,31 @@
+{
+  "name": "multi-drive",
+  "displayName": "Multi Drive",
+  "version": "1.0.0",
+  "description": "OneDrive and Dropbox MCP for AI apps: find, read and organise files across all your drives.",
+  "author": {
+    "name": "Lumman",
+    "url": "https://lumman.co"
+  },
+  "homepage": "https://lumman.co/mcp/multi-drive",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/lumman-lab/multi-drive#readme",
+  "supportUrl": "https://github.com/lumman-lab/multi-drive#support",
+  "privacyPolicyUrl": "https://lumman.co/privacy",
+  "termsOfServiceUrl": "https://lumman.co/terms",
+  "repository": "https://github.com/lumman-lab/multi-drive",
+  "license": "MIT",
+  "keywords": [
+    "onedrive",
+    "dropbox",
+    "sharepoint",
+    "files",
+    "documents",
+    "file-search",
+    "word",
+    "excel",
+    "powerpoint",
+    "pdf",
+    "multiple-accounts"
+  ]
+}
