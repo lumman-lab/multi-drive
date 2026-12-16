@@ -81,7 +81,7 @@ The connector answers a client's first call with where to sign in. The client re
 
 Claude Code, Cursor, Gemini CLI and Antigravity load two skills with the connector, and pick one by themselves when a request matches it. In Claude Code each is also a command, such as `/multi-drive:find`.
 
-- `find` - a file found across every drive by its name, the words inside or when it changed, then read and answered from, with every drive it could not search named. Changes nothing.
+- `find` - a file found across every drive by its name, when it changed or, where the drive allows, the words inside, then read and answered from, with every drive it could not search named. Changes nothing.
 - `tidy` - files moved, renamed and sorted into new folders, shown to you as a plan first and done only after you say yes to it. No file is deleted.
 
 Examples:
