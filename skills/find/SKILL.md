@@ -1,6 +1,6 @@
 ---
 name: find
-description: Find a file across every connected OneDrive and Dropbox - personal or work, several accounts at once - by its name, the words inside or when it changed, then read it and say what it says. Use when asked where a file is, what a document says, or which files changed. Changes nothing.
+description: Find a file across every connected Google Drive, OneDrive and Dropbox - personal or work, several accounts at once - by its name, the words inside or when it changed, then read it and say what it says. Use when asked where a file is, what a document says, or which files changed. Changes nothing.
 ---
 
 # Find a file in every drive

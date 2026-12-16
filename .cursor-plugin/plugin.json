@@ -1,8 +1,8 @@
 {
   "name": "multi-drive",
   "displayName": "Multi Drive",
-  "version": "1.0.0",
-  "description": "OneDrive and Dropbox MCP for AI apps: find, read and organise files across all your drives.",
+  "version": "1.0.1",
+  "description": "Every Google Drive™, OneDrive and Dropbox account in one MCP: find, read, move and rename files.",
   "author": {
     "name": "Lumman"
   },
@@ -10,6 +10,7 @@
   "repository": "https://github.com/lumman-lab/multi-drive",
   "license": "MIT",
   "keywords": [
+    "google-drive",
     "onedrive",
     "dropbox",
     "sharepoint",

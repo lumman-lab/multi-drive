@@ -1,8 +1,8 @@
 # Multi Drive
 
-OneDrive and Dropbox MCP for AI apps: find, read and organise files across all your drives.
+Every Google Drive™, OneDrive and Dropbox account in one MCP: find, read, move and rename files.
 
-Multi Drive is a remote MCP server run by Lumman Ltd. It puts every OneDrive and Dropbox you connect, personal or work, behind one connector. An AI client searches all of them in one call, reads Word, Excel, PowerPoint and PDF files, and moves, renames and sorts files into folders. A work account's SharePoint files come with its OneDrive.
+Multi Drive is a remote MCP server run by Lumman Ltd. It puts every Google Drive, OneDrive and Dropbox you connect, personal or work, behind one connector. An AI client searches all of them in one call and reads Word, Excel, PowerPoint and PDF files and Google Docs, Sheets and Slides. It moves, renames and sorts files into folders, and edits the words of a Google Doc. A work account's SharePoint files come with its OneDrive.
 
 This repository holds what clients install: the manifests for Claude Code, Cursor, Gemini CLI and Antigravity, and two skills. The server itself is not in it.
 
@@ -106,7 +106,7 @@ Examples:
 
 Every client sends its calls to https://drive.lumman.co/mcp, run by Lumman. Signing in runs through the authorisation server that address names.
 
-Lumman keeps no copy of your files: they are read from Microsoft or Dropbox each time a client asks, and passed on only to the client you approved. The words of every file are screened for prompt attacks before they reach your AI client, and the words of everything a client writes before they reach your drive.
+Lumman keeps no copy of your files: they are read from Google, Microsoft or Dropbox each time a client asks, and passed on only to the client you approved. The words of every file are screened for prompt attacks before they reach your AI client, and the words of everything a client writes before they reach your drive.
 
 What the connector passes on, and to whom - the screening service among them - is in the privacy policy: https://lumman.co/privacy.
 
@@ -114,7 +114,7 @@ The tidy skill asks the client to show its plan and wait for your yes. What the 
 
 ## Limits
 
-- `docs_edit` works only on a Google Doc; Google Drive joins once Google approves Multi Drive.
+- `docs_edit` works only on a Google Doc.
 - Dropbox may match words in a file's name alone.
 - Actions are limited per day and per month; past the limit, a call is refused with the time of the next one.
 - A file whose words screen as a prompt attack is held back, and a call whose screening cannot finish is refused.
@@ -130,3 +130,5 @@ Write to the address under Contact Us in Lumman's privacy policy: https://lumman
 ## Licence
 
 The files in this repository are under the MIT licence in [LICENSE](LICENSE). The Multi Drive service they connect to is provided under Lumman's terms: https://lumman.co/terms.
+
+Google Drive is a trademark of Google Inc. Use of this trademark is subject to Google Permissions. Google Docs is a trademark of Google LLC. OneDrive is a trademark of the Microsoft group of companies.
