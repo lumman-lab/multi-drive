@@ -1,6 +1,6 @@
 ---
 name: tidy
-description: Sort files into folders in a connected Google Drive, OneDrive or Dropbox - move them, rename them and make new folders - shown to the person as a plan first and done only after they say yes to it. Nothing is ever deleted. Use when asked to tidy, file away, rename or sort files into folders.
+description: Sort files into folders in a connected Google Drive, OneDrive or Dropbox - move them, rename them and make new folders - shown to the person as a plan first and done only after they say yes to it. No file is deleted. Use when asked to tidy, file away, rename or sort files into folders.
 ---
 
 # Sort files into folders

@@ -82,7 +82,7 @@ The connector answers a client's first call with where to sign in. The client re
 Claude Code, Cursor, Gemini CLI and Antigravity load two skills with the connector, and pick one by themselves when a request matches it. In Claude Code each is also a command, such as `/multi-drive:find`.
 
 - `find` - a file found across every drive by its name, the words inside or when it changed, then read and answered from, with every drive it could not search named. Changes nothing.
-- `tidy` - files moved, renamed and sorted into new folders, shown to you as a plan first and done only after you say yes to it. Nothing is deleted.
+- `tidy` - files moved, renamed and sorted into new folders, shown to you as a plan first and done only after you say yes to it. No file is deleted.
 
 Examples:
 
@@ -104,9 +104,9 @@ Examples:
 
 ## Where your files go
 
-Every client sends its calls to https://drive.lumman.co/mcp, run by Lumman. Signing in runs through the authorisation server that address names.
+Every client sends its calls to https://drive.lumman.co/mcp, run by Lumman. Sign-in runs through the OAuth server that address points to.
 
-Lumman keeps no copy of your files: they are read from Google, Microsoft or Dropbox each time a client asks, and passed on only to the client you approved. The words of every file are screened for prompt attacks before they reach your AI client, and the words of everything a client writes before they reach your drive.
+Lumman keeps no copy of your files: they are read from Google, Microsoft or Dropbox each time a client asks, and passed on to the client you approved. The words of every file are screened for prompt attacks before they reach your AI client, and the words of everything a client writes before they reach your drive.
 
 What the connector passes on, and to whom - the screening service among them - is in the privacy policy: https://lumman.co/privacy.
 
@@ -115,9 +115,8 @@ The tidy skill asks the client to show its plan and wait for your yes. What the 
 ## Limits
 
 - `docs_edit` works only on a Google Doc.
-- Dropbox may match words in a file's name alone.
-- Actions are limited per day and per month; past the limit, a call is refused with the time of the next one.
-- A file whose words screen as a prompt attack is held back, and a call whose screening cannot finish is refused.
+- Dropbox may search file names only.
+- A file that reads as a prompt attack is held back; if checking cannot finish, the call is refused.
 
 ## Security
 

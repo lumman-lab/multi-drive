@@ -1,6 +1,6 @@
 {
   "name": "multi-drive",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Every Google Drive™, OneDrive and Dropbox account in one MCP: find, read, move and rename files.",
   "mcpServers": {
     "multi-drive": {
