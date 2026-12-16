@@ -12,7 +12,7 @@ description: Sort files into folders in a connected Google Drive, OneDrive or Dr
 
 A file moves only within its own drive. Where an answer's outcome is unknown, the provider never confirmed the change: search again before you try it a second time.
 
-Answer with what was changed, each with its link, and anything that was not done, with why.
+Answer with what was changed, each with its link where the answer gives one, and anything that was not done, with why.
 
 Examples:
 

@@ -2,7 +2,7 @@
 
 Every Google Drive™, OneDrive and Dropbox account in one MCP: find, read, move and rename files.
 
-Multi Drive is a remote MCP server run by Lumman Ltd. It puts every Google Drive, OneDrive and Dropbox you connect, personal or work, behind one connector. An AI client searches all of them in one call and reads Word, Excel, PowerPoint and PDF files and Google Docs, Sheets and Slides. It moves, renames and sorts files into folders, and edits the words of a Google Doc. A work account's SharePoint files come with its OneDrive.
+Multi Drive is a remote MCP server run by Lumman Ltd. It puts every Google Drive, OneDrive and Dropbox you connect, personal or work, behind one connector. An AI client searches all of them in one call and reads Word, Excel, PowerPoint and PDF files and Google Docs, Sheets and Slides. It moves, renames and sorts files into folders, and edits the words of unshared Google Docs. A work account's SharePoint files come with its OneDrive.
 
 This repository holds what clients install: the manifests for Claude Code, Cursor, Gemini CLI and Antigravity, and two skills. The server itself is not in it.
 
